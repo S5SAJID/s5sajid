@@ -12,6 +12,7 @@
 - ⚡ My Stack: React, Next.js, Tailwind, TypeScript, Bun/Node, Python, and Flutter.
 - 🚀 Check out my featured repos for real-world examples of my work.
 - 📫 Let's build something amazing. Reach me at [s5sajidyt@gmail.com](mailto:s5sajidyt@gmail.com) or connect below.
+- 🇵🇸 I do not work with any Israeli or zionist clients, because I stand am a human, with humanity, standing against the ongoing killing (martyring) of hundreds of thousands of Palestinian civilians and the displacement of millions more. I stand against genocide and support the freedom of Palestine and Palestine's right to exist.
 
 <br/>
 
